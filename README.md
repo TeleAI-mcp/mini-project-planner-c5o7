@@ -1,2 +1,3 @@
-# mini-project-planner-c5o7
-Automated issue comment bot repository
+# Mini Project Planner C5O7
+
+Automated issue comment bot repository.
